@@ -9,7 +9,6 @@
 * Abathur ![Abathur](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Abathur.png)
 * LUL ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/LUL.png) (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
 * Heimerdonger ![Heimerdonger](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Heimerdonger.png)
-* PICNIC ![PICNIC](https://raw.github.com/destinygg/website/master/scripts/emotes/img/PICNIC.png) (Copyright by RightToBearArmsLOL)
 * ASLAN ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/img/ASLAN.png) (Copyright by mitsaff16)
 * DJAslan ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) (Copyright by RightToBearArmsLOL)
 * SoSad ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoSad.png)
@@ -27,3 +26,6 @@
 * SSSsss ![SSSsss](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-SSSsss.png)
 * FailFish ![FailFish](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-FailFish.png)
 * BasedGod ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BasedGod.png)
+
+### Removed emotes
+* PICNIC ![PICNIC](https://raw.github.com/destinygg/website/master/scripts/emotes/img/PICNIC.png) (Copyright by RightToBearArmsLOL, idea from Mikecom32)
