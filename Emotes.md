@@ -26,6 +26,3 @@
 * SSSsss ![SSSsss](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-SSSsss.png)
 * FailFish ![FailFish](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-FailFish.png)
 * BasedGod ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BasedGod.png)
-
-### Removed emotes
-* PICNIC ![PICNIC](https://raw.github.com/destinygg/website/master/scripts/emotes/img/PICNIC.png) (Copyright by RightToBearArmsLOL, idea from Mikecom32)
