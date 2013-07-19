@@ -12,6 +12,7 @@
 * ASLAN ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/img/ASLAN.png) (Copyright by mitsaff16)
 * DJAslan ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) (submitted by RightToBearArmsLOL)
 * SoSad ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoSad.png) (submitted by RightToBearArmsLOL)
+* DURRSTINY ![DURRSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DURRSTINY.png) (submitted by xxtphty)
 
 ## Emotes from TwitchTV
 * Kappa ![Kappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-Kappa.png)
