@@ -1,29 +1,32 @@
 ## "Custom" emotes
-* Dravewin ![Dravewin](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Dravewin.png) (submitted by DidMyWorst)
-* INFESTINY ![INFESTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/img/INFESTINY.png) (submitted by DidMyWorst)
-* FIDGETLOL ![FIDGETLOL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FIDGETLOL.png) (submitted by DidMyWorst)
-* Hhhehhehe ![Hhhehhehe](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Hhhehhehe.png) (submitted by DidMyWorst)
-* GameOfThrows ![GameOfThrows](https://raw.github.com/destinygg/website/master/scripts/emotes/img/GameOfThrows.png) (submitted by RightToBearArmsLOL)
-* WORTH ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/img/WORTH.png) (submitted by RightToBearArmsLOL)
-* FeedNathan ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FeedNathan.png) (submitted by RightToBearArmsLOL)
-* Abathur ![Abathur](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Abathur.png) (submitted by RightToBearArmsLOL)
-* LUL ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/LUL.png) (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
-* Heimerdonger ![Heimerdonger](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Heimerdonger.png) (submitted by RightToBearArmsLOL)
-* ASLAN ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/img/ASLAN.png) (Copyright by mitsaff16)
-* DJAslan ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) (submitted by RightToBearArmsLOL)
-* SoSad ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoSad.png) (submitted by RightToBearArmsLOL)
-* DURRSTINY ![DURRSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DURRSTINY.png) (submitted by xxtphty)
+* ![Abathur](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Abathur.png) Abathur (submitted by RightToBearArmsLOL)
+* ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/img/ASLAN.png) ASLAN (Copyright by mitsaff16)
+* ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) DJAslan (submitted by RightToBearArmsLOL)
+* ![Dravewin](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Dravewin.png) Dravewin (submitted by DidMyWorst)
+* ![DURRSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DURRSTINY.png) DURRSTINY (submitted by xxtphty)
+* ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FeedNathan.png) FeedNathan (submitted by RightToBearArmsLOL)
+* ![FIDGETLOL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FIDGETLOL.png) FIDGETLOL (submitted by DidMyWorst)
+* ![GameOfThrows](https://raw.github.com/destinygg/website/master/scripts/emotes/img/GameOfThrows.png) GameOfThrows (submitted by RightToBearArmsLOL)
+* ![Heimerdonger](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Heimerdonger.png) Heimerdonger (submitted by RightToBearArmsLOL)
+* ![Hhhehhehe](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Hhhehhehe.png) Hhhehhehe (submitted by DidMyWorst)
+* ![INFESTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/img/INFESTINY.png) INFESTINY (submitted by DidMyWorst)
+* ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/LUL.png) LUL (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
+* ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/img/NoTears.png) NoTears (submitted by Saikogekido)
+* ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/img/OverRustle.png) OverRustle (submitted by Saikogekido)
+* ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoSad.png) SoSad (submitted by RightToBearArmsLOL)
+* ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SURPRISE.png) SURPRISE (submitted by xxtphty)
+* ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/img/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 
 ## Emotes from TwitchTV
-* Kappa ![Kappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-Kappa.png)
-* Klappa ![Klappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-Klappa.png)
-* DappaKappa ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-DappaKappa.png)
-* BibleThump ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BibleThump.png)
-* BloodTrail ![BloodTrail](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BloodTrail.png)
-* BrainSlug ![BrainSlug](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BrainSlug.png)
-* FrankerZ ![FrankerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-FrankerZ.png)
-* Kreygasm ![Kreygasm](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-Kreygasm.png)
-* PJSalt ![PJSalt](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-PJSalt.png)
-* SSSsss ![SSSsss](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-SSSsss.png)
-* FailFish ![FailFish](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-FailFish.png)
-* BasedGod ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BasedGod.png)
+* ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BasedGod.png) BasedGod 
+* ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BibleThump.png) BibleThump 
+* ![BloodTrail](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BloodTrail.png) BloodTrail 
+* ![BrainSlug](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-BrainSlug.png) BrainSlug 
+* ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-DappaKappa.png) DappaKappa 
+* ![FailFish](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-FailFish.png) FailFish 
+* ![FrankerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-FrankerZ.png) FrankerZ 
+* ![Kappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-Kappa.png) Kappa 
+* ![Klappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-Klappa.png) Klappa 
+* ![Kreygasm](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-Kreygasm.png) Kreygasm
+* ![PJSalt](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-PJSalt.png) PJSalt
+* ![SSSsss](https://raw.github.com/destinygg/website/master/scripts/emotes/img/twitch-SSSsss.png) SSSsss 
