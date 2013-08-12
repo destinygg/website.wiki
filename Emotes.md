@@ -3,6 +3,7 @@
 * ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/img/ASLAN.png) ASLAN (Copyright by mitsaff16)
 * ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) DJAslan (submitted by RightToBearArmsLOL)
 * ![Dravewin](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Dravewin.png) Dravewin (submitted by DidMyWorst)
+* ![DuckerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DuckerZ.png) DuckerZ (submitted by RightToBearArmsLOL)
 * ![DURRSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DURRSTINY.png) DURRSTINY (submitted by xxtphty)
 * ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FeedNathan.png) FeedNathan (submitted by RightToBearArmsLOL)
 * ![FIDGETLOL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FIDGETLOL.png) FIDGETLOL (submitted by DidMyWorst)
