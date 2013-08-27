@@ -1,6 +1,9 @@
 ## "Custom" emotes
 * ![Abathur](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Abathur.png) Abathur (submitted by RightToBearArmsLOL)
+* ![AngelThump](https://raw.github.com/destinygg/website/master/scripts/emotes/img/AngelThump.png) AngelThump (submitted by RightToBearArmsLOL)
 * ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/img/ASLAN.png) ASLAN (Copyright by mitsaff16)
+* ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/img/BasedGod.png) BasedGod (submitted by RightToBearArmsLOL)
+* ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/img/BibleThump.png) BibleThump (submitted by RightToBearArmsLOL)
 * ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DappaKappa.png) DappaKappa (submitted by RightToBearArmsLOL)
 * ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) DJAslan (submitted by RightToBearArmsLOL)
 * ![Dravewin](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Dravewin.png) Dravewin (submitted by DidMyWorst)
@@ -8,6 +11,7 @@
 * ![DURRSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DURRSTINY.png) DURRSTINY (submitted by xxtphty)
 * ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FeedNathan.png) FeedNathan (submitted by RightToBearArmsLOL)
 * ![FIDGETLOL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FIDGETLOL.png) FIDGETLOL (submitted by DidMyWorst)
+* ![FrankerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/img/FrankerZ.png) FrankerZ (submitted by RightToBearArmsLOL)
 * ![GameOfThrows](https://raw.github.com/destinygg/website/master/scripts/emotes/img/GameOfThrows.png) GameOfThrows (submitted by RightToBearArmsLOL)
 * ![Heimerdonger](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Heimerdonger.png) Heimerdonger (submitted by RightToBearArmsLOL)
 * ![Hhhehhehe](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Hhhehhehe.png) Hhhehhehe (submitted by DidMyWorst)
