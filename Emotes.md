@@ -20,9 +20,11 @@
 * ![Klappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Klappa.png) Klappa (submitted by RightToBearArmsLOL)
 * ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/LUL.png) LUL (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
 * ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/img/NoTears.png) NoTears (submitted by SaikoGekido)
+* ![OhKrappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/OhKrappa.png) OhKrappa (submitted by RightToBearArmsLOL)
 * ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/img/OverRustle.png) OverRustle (submitted by SaikoGekido)
 * ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoSad.png) SoSad (submitted by RightToBearArmsLOL)
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SURPRISE.png) SURPRISE (submitted by xxtphty)
+* ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/img/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
 * ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/img/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 
 ## Emotes from TwitchTV
