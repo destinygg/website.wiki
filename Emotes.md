@@ -22,6 +22,7 @@
 * ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/img/NoTears.png) NoTears (submitted by SaikoGekido)
 * ![OhKrappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/OhKrappa.png) OhKrappa (submitted by RightToBearArmsLOL)
 * ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/img/OverRustle.png) OverRustle (submitted by SaikoGekido)
+* ![SoDoge](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoDoge.png) SoDoge (submitted by RightToBearArmsLOL)
 * ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoSad.png) SoSad (submitted by RightToBearArmsLOL)
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SURPRISE.png) SURPRISE (submitted by xxtphty)
 * ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/img/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
