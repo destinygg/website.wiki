@@ -27,6 +27,7 @@
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SURPRISE.png) SURPRISE (submitted by xxtphty)
 * ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/img/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
 * ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/img/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
+* ![WhoahDude](https://raw.github.com/destinygg/website/master/scripts/emotes/img/WhoahDude.png) WhoahDude (submitted by Bronzer)
 
 ## Emotes from TwitchTV
 #RIP IN PEACE
