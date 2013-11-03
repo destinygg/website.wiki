@@ -20,6 +20,7 @@
 * ![Kappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Kappa.png) Kappa (submitted by RightToBearArmsLOL)
 * ![Klappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Klappa.png) Klappa (submitted by RightToBearArmsLOL)
 * ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/img/LUL.png) LUL (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
+* ![MotherFuckinGame](https://raw.github.com/destinygg/website/master/scripts/emotes/img/MotherFuckinGame.png) MotherFuckinGame (submitted by RightToBearArmsLOL)
 * ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/img/NoTears.png) NoTears (submitted by SaikoGekido)
 * ![OhKrappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/OhKrappa.png) OhKrappa (submitted by RightToBearArmsLOL)
 * ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/img/OverRustle.png) OverRustle (submitted by SaikoGekido)
