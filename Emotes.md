@@ -5,6 +5,7 @@
 * ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/img/BasedGod.png) BasedGod (submitted by RightToBearArmsLOL)
 * ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/img/BibleThump.png) BibleThump (submitted by RightToBearArmsLOL)
 * ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DappaKappa.png) DappaKappa (submitted by RightToBearArmsLOL)
+* ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DESBRO.png) DESBRO (made by Lil_Jokerr submitted by Desrow himself)
 * ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) DJAslan (submitted by RightToBearArmsLOL)
 * ![Dravewin](https://raw.github.com/destinygg/website/master/scripts/emotes/img/Dravewin.png) Dravewin (submitted by DidMyWorst)
 * ![DuckerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DuckerZ.png) DuckerZ (submitted by RightToBearArmsLOL)
