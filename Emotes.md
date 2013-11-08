@@ -29,6 +29,7 @@
 * ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SoSad.png) SoSad (submitted by RightToBearArmsLOL)
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/img/SURPRISE.png) SURPRISE (submitted by xxtphty)
 * ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/img/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
+* ![UWOTM8](https://raw.github.com/destinygg/website/master/scripts/emotes/img/UWOTM8.png) UWOTM8(submitted by xxtphty)
 * ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/img/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 * ![WhoahDude](https://raw.github.com/destinygg/website/master/scripts/emotes/img/WhoahDude.png) WhoahDude (submitted by Bronzer)
 
