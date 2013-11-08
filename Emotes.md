@@ -4,6 +4,7 @@
 * ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/img/ASLAN.png) ASLAN (Copyright by mitsaff16)
 * ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/img/BasedGod.png) BasedGod (submitted by RightToBearArmsLOL)
 * ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/img/BibleThump.png) BibleThump (submitted by RightToBearArmsLOL)
+* ![DaFeels](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DaFeels.png) DaFeels (submitted by RightToBearArmsLOL)
 * ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DappaKappa.png) DappaKappa (submitted by RightToBearArmsLOL)
 * ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DESBRO.png) DESBRO (made by Lil_Jokerr submitted by Desrow himself)
 * ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/img/DJAslan.png) DJAslan (submitted by RightToBearArmsLOL)
