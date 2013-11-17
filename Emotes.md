@@ -1,10 +1,10 @@
 ## "Custom" emotes
 * ![Abathur](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Abathur.png) Abathur (submitted by RightToBearArmsLOL)
 * ![AngelThump](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/AngelThump.png) AngelThump (submitted by RightToBearArmsLOL)
-* ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) ASLAN (Copyright by mitsaff16)
+* ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) ASLAN  (submitted by Mitsaff)
 * ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BasedGod.png) BasedGod (submitted by RightToBearArmsLOL)
 * ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BibleThump.png) BibleThump (submitted by RightToBearArmsLOL)
-* ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png) CallCatz (If you submitted this, talk to sztanpet or RTBA to be listed here)
+* ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png) CallCatz (submitted by Mitsaff)
 * ![CallChad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallChad.png) CallChad (submitted by D34th101)
 * ![DaFeels](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DaFeels.png) DaFeels (submitted by mitsaff16)
 * ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DappaKappa.png) DappaKappa (submitted by RightToBearArmsLOL)
