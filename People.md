@@ -1,0 +1,63 @@
+# VIPs
+
+
+ **Archael7** - Creator of FF Tactics 1.3 Mod [youtube.com/Archael7](youtube.com/Archael7)
+
+ **ChanmanV** - Co-Host of Unfiltered, plays Hearthstone likes its his job.  [twitch.tv/ChanmanV] (twitch.tv/ChanmanV)
+
+ **desRowfighting** - DESBRO. [twitch.tv/desrowfighting] (twitch.tv/desrowfighting) ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png)
+
+ **Double_ultras** - Destiny's Ex-Wife. Mother of Destiny's child, Nathan. 
+
+ **Erisann** - Destiny's Girlfriend and safekeeper of ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) [twitch.tv/Erisann] (twitch.tv/Erisann) 
+
+ **Fate** - Also known as Beebz. League of Legends streamer.  [twitch.tv/FateFalls] (twitch.tv/FateFalls)
+
+ **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. [twitch.tv/LiquidSheth] (twitch.tv/LiquidSheth) ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png)
+
+ **mibonnell** - Destiny's Mum
+
+ **Morrow** - Terran pro from Team Property. Map Maker Extraordinaire. [twitch.tv/MorroW] (twitch.tv/MorroW)
+
+ **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. [twitch.tv/ROOTCatZ] (twitch.tv/ROOTCatZ) ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)
+
+ **RenegadeZero** - Kyle. Long time friend of Destiny. DoTA Fan.
+
+ **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back. VoDs on YouTube! [twitch.tv/spsdebo] (twitch.tv/spsdebo)
+***
+
+
+# Notable People
+
+**Cammalese** - Best ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BasedGod.png) in chat 
+
+**Cheekzz** - OldFag 
+
+**Copticlol** - Former League of Legends Ranked 5s Teammate. 
+
+**Elevencyan** - Creator of Destiny Art.  [i.imgur.com/bl5LhWJ.png] (i.imgur.com/bl5LhWJ.png)
+
+**EnjoiiPanda** - OldFag 
+
+**iBleeedOranGe**  - Lurker & head moderator of [reddit.com/r/diablo] (reddit.com/r/diablo)
+
+**Littlebill902** - OldFag 
+
+**Nathanias** - SC2 Player and Caster. Former ROOT Member. [twitch.tv/Nathanias] (twitch.tv/Nathanias)
+
+**Neonkitza** - OldFag
+
+**PlasticSpoons** - League of Legends player. Ex-GF of XJ9.
+
+**RNAA** - Former top 50 NA Zerg. 
+
+**RicercarSC** - That guy with perfect pitch. OldFag from JTV.
+
+**Siglemic** - NA's best Super Mario 64 speed runner. [twitch.tv/siglemic] (twitch.tv/siglemic)
+
+**Speed112** - OldFag 
+
+**ukdaza** - Composition Challenge Winner [http://blog.destiny.gg/composition-challenge-1-results/] (http://blog.destiny.gg/composition-challenge-1-results/) 
+***
+
+**(If you are a notable person or VIP and want something changed, message RightToBearArmsLOL in chat or talk to Destiny/sztanpet/Ceneza (or make an account and edit yourself ![FrankerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FrankerZ.png))**
