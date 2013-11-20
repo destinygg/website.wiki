@@ -31,21 +31,21 @@
 
 **Cammalese** - Best ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BasedGod.png) in chat 
 
-**Cheekzz** - OldFag 
+**Cheekzz** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
 **Copticlol** - Former League of Legends Ranked 5s Teammate. 
 
 **Elevencyan** - Creator of Destiny Art.  [i.imgur.com/bl5LhWJ.png] (i.imgur.com/bl5LhWJ.png)
 
-**EnjoiiPanda** - OldFag 
+**EnjoiiPanda** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
 **iBleeedOranGe**  - Lurker & head moderator of [reddit.com/r/diablo] (reddit.com/r/diablo)
 
-**Littlebill902** - OldFag 
+**Littlebill902** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
 **Nathanias** - SC2 Player and Caster. Former ROOT Member. [twitch.tv/Nathanias] (twitch.tv/Nathanias)
 
-**Neonkitza** - OldFag
+**Neonkitza** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
 **PlasticSpoons** - League of Legends player. Ex-GF of XJ9.
 
@@ -55,7 +55,7 @@
 
 **Siglemic** - NA's best Super Mario 64 speed runner. [twitch.tv/siglemic] (twitch.tv/siglemic)
 
-**Speed112** - OldFag 
+**Speed112** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
 **ukdaza** - Composition Challenge Winner [http://blog.destiny.gg/composition-challenge-1-results/] (http://blog.destiny.gg/composition-challenge-1-results/) 
 ***
