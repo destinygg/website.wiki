@@ -23,7 +23,7 @@
 
  **RenegadeZero** - Kyle. Long time friend of Destiny. DoTA Fan.
 
- **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back. VoDs on YouTube! [twitch.tv/spsdebo] (twitch.tv/spsdebo)
+ **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back in the day. VoDs on YouTube! [twitch.tv/spsdebo] (twitch.tv/spsdebo)
 ***
 
 
