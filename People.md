@@ -13,13 +13,13 @@
 
  **Fate** - Also known as Beebz. League of Legends streamer.  [twitch.tv/FateFalls] (twitch.tv/FateFalls)
 
- **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png) [twitch.tv/LiquidSheth] (twitch.tv/LiquidSheth) 
+ **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png)  [twitch.tv/LiquidSheth] (twitch.tv/LiquidSheth) 
 
  **mibonnell** - Destiny's Mum
 
  **Morrow** - Terran pro from Team Property. Map Maker Extraordinaire. [twitch.tv/MorroW] (twitch.tv/MorroW)
 
- **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png) [twitch.tv/ROOTCatZ] (twitch.tv/ROOTCatZ) 
+ **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)  [twitch.tv/ROOTCatZ] (twitch.tv/ROOTCatZ) 
 
  **RenegadeZero** - Kyle. Long time friend of Destiny. DoTA Fan.
 
