@@ -5,7 +5,7 @@
 
  **ChanmanV** - Co-Host of Unfiltered, plays Hearthstone likes its his job.  [twitch.tv/ChanmanV] (twitch.tv/ChanmanV)
 
- **desRowfighting** - DESBRO. [twitch.tv/desrowfighting] (twitch.tv/desrowfighting) ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png)
+ **desRowfighting** - DESBRO. ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) [twitch.tv/desrowfighting] (twitch.tv/desrowfighting) 
 
  **Double_ultras** - Destiny's Ex-Wife. Mother of Destiny's child, Nathan. ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png)
 
@@ -13,13 +13,13 @@
 
  **Fate** - Also known as Beebz. League of Legends streamer.  [twitch.tv/FateFalls] (twitch.tv/FateFalls)
 
- **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. [twitch.tv/LiquidSheth] (twitch.tv/LiquidSheth) ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png)
+ **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png) [twitch.tv/LiquidSheth] (twitch.tv/LiquidSheth) 
 
  **mibonnell** - Destiny's Mum
 
  **Morrow** - Terran pro from Team Property. Map Maker Extraordinaire. [twitch.tv/MorroW] (twitch.tv/MorroW)
 
- **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. [twitch.tv/ROOTCatZ] (twitch.tv/ROOTCatZ) ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)
+ **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png) [twitch.tv/ROOTCatZ] (twitch.tv/ROOTCatZ) 
 
  **RenegadeZero** - Kyle. Long time friend of Destiny. DoTA Fan.
 
