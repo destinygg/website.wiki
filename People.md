@@ -59,4 +59,4 @@
 **ukdaza** - Composition Challenge Winner [http://blog.destiny.gg/composition-challenge-1-results/] (http://blog.destiny.gg/composition-challenge-1-results/) 
 ***
 
-**(If you are a notable person or VIP and want something changed, message RightToBearArmsLOL in chat or talk to Destiny/Ceneza (or make an account and edit yourself ![FrankerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FrankerZ.png))**
+**(If you are a notable person or VIP and want something changed, message RightToBearArmsLOL in chat or talk to Destiny(or make an account and edit yourself ![FrankerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FrankerZ.png))**
