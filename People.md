@@ -1,28 +1,28 @@
 # VIPs  ![VIP](https://raw.github.com/destinygg/website/master/scripts/icons/icons/vip.png)
 
- **Archael7** - Creator of FF Tactics 1.3 Mod [youtube.com/Archael7](youtube.com/Archael7)
+ **Archael7** - Creator of FF Tactics 1.3 Mod [youtube.com/Archael7](http://youtube.com/Archael7)
 
- **ChanmanV** - Co-Host of Unfiltered, plays Hearthstone likes its his job.  [twitch.tv/ChanmanV] (twitch.tv/ChanmanV)
+ **ChanmanV** - Co-Host of Unfiltered, plays Hearthstone likes its his job.  [twitch.tv/ChanmanV] (http://twitch.tv/ChanmanV)
 
- **desRowfighting** - DESBRO. ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) [twitch.tv/desrowfighting] (twitch.tv/desrowfighting) 
+ **desRowfighting** - DESBRO. ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) [twitch.tv/desrowfighting] (http://twitch.tv/desrowfighting) 
 
  **Double_ultras** - Destiny's Ex-GF. Mother of Destiny's child, Nathan. ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png)
 
- **Erisann** - Destiny's Girlfriend and safekeeper of ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) [twitch.tv/Erisann] (twitch.tv/Erisann) 
+ **Erisann** - Destiny's Girlfriend and safekeeper of ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) [twitch.tv/Erisann] (http://twitch.tv/Erisann) 
 
- **Fate** - Also known as Beebz. League of Legends streamer.  [twitch.tv/FateFalls] (twitch.tv/FateFalls)
+ **Fate** - Also known as Beebz. League of Legends streamer.  [twitch.tv/FateFalls] (http://twitch.tv/FateFalls)
 
- **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png)  [twitch.tv/LiquidSheth] (twitch.tv/LiquidSheth) 
+ **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png)  [twitch.tv/LiquidSheth] (http://twitch.tv/LiquidSheth) 
 
  **mibonnell** - Destiny's Mum
 
- **Morrow** - Terran pro from Team Property. Map Maker Extraordinaire. [twitch.tv/MorroW] (twitch.tv/MorroW)
+ **Morrow** - Terran pro from Team Property. Map Maker Extraordinaire. [twitch.tv/MorroW] (http://twitch.tv/MorroW)
 
- **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)  [twitch.tv/ROOTCatZ] (twitch.tv/ROOTCatZ) 
+ **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)  [twitch.tv/ROOTCatZ] (http://twitch.tv/ROOTCatZ) 
 
  **RenegadeZero** - Kyle. Long time friend of Destiny. DoTA Fan.
 
- **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back in the day. VoDs on YouTube! [twitch.tv/spsdebo] (twitch.tv/spsdebo)
+ **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back in the day. VoDs on YouTube! [twitch.tv/spsdebo] (http://twitch.tv/spsdebo)
 ***
 
 
@@ -34,15 +34,15 @@
 
 **Copticlol** - Former League of Legends Ranked 5s Teammate. 
 
-**Elevencyan** - Creator of Destiny Art.  [i.imgur.com/bl5LhWJ.png] (i.imgur.com/bl5LhWJ.png)
+**Elevencyan** - Creator of Destiny Art.  [i.imgur.com/bl5LhWJ.png] (http://i.imgur.com/bl5LhWJ.png)
 
 **EnjoiiPanda** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
-**iBleeedOranGe**  - Lurker & head moderator of [reddit.com/r/diablo] (reddit.com/r/diablo)
+**iBleeedOranGe**  - Lurker & head moderator of [reddit.com/r/diablo] (http://reddit.com/r/diablo)
 
 **Littlebill902** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
-**Nathanias** - SC2 Player and Caster. Former ROOT Member. [twitch.tv/Nathanias] (twitch.tv/Nathanias)
+**Nathanias** - SC2 Player and Caster. Former ROOT Member. [twitch.tv/Nathanias] (http://twitch.tv/Nathanias)
 
 **Neonkitza** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
@@ -52,7 +52,7 @@
 
 **RicercarSC** - That guy with perfect pitch. OldFag from JTV.
 
-**Siglemic** - NA's best Super Mario 64 speed runner. [twitch.tv/siglemic] (twitch.tv/siglemic)
+**Siglemic** - NA's best Super Mario 64 speed runner. [twitch.tv/siglemic] (http://twitch.tv/siglemic)
 
 **Speed112** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
