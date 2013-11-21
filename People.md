@@ -1,5 +1,4 @@
-# VIPs
-
+# VIPs  ![VIP](https://raw.github.com/destinygg/website/master/scripts/icons/icons/vip.png)
 
  **Archael7** - Creator of FF Tactics 1.3 Mod [youtube.com/Archael7](youtube.com/Archael7)
 
@@ -27,7 +26,7 @@
 ***
 
 
-# Notable People
+# Notable People ![Notable](https://raw.github.com/destinygg/website/master/scripts/icons/icons/notable.png)
 
 **Cammalese** - Best ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BasedGod.png) in chat 
 
