@@ -6,7 +6,7 @@
 
  **desRowfighting** - DESBRO. ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) [twitch.tv/desrowfighting] (twitch.tv/desrowfighting) 
 
- **Double_ultras** - Destiny's Ex-Wife. Mother of Destiny's child, Nathan. ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png)
+ **Double_ultras** - Destiny's Ex-GF. Mother of Destiny's child, Nathan. ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png)
 
  **Erisann** - Destiny's Girlfriend and safekeeper of ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) [twitch.tv/Erisann] (twitch.tv/Erisann) 
 
