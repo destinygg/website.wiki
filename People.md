@@ -42,6 +42,10 @@
 
 **Littlebill902** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
+**Multiboxing** - Makes gaming software and websites. Original CEO of Wowhead, owner of Pwnboxer and Dimmdrive.com. Early JTV Admin. 
+
+**MisterSparkle** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
+
 **Nathanias** - SC2 Player and Caster. Former ROOT Member. [twitch.tv/Nathanias] (http://twitch.tv/Nathanias)
 
 **Neonkitza** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
