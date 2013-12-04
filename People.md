@@ -50,7 +50,7 @@
 
 **RNAA** - Former top 50 NA Zerg. 
 
-**RicercarSC** - That guy with perfect pitch. OldFag from JTV.
+**RicercarSC** -  That guy with perfect pitch. Produces music, and is pretty knowledgeable about music in general. OldFag from JTV.
 
 **Siglemic** - NA's best Super Mario 64 speed runner. [twitch.tv/siglemic] (http://twitch.tv/siglemic)
 
