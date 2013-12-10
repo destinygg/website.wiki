@@ -56,7 +56,7 @@
 
 **RicercarSC** -  That guy with perfect pitch. Produces music, and is pretty knowledgeable about music in general. OldFag from JTV.
 
-**TheAbraxas** - IRL friend of Destiny and occasional streamer. Sysadmin by day.
+**TheAbraxas** - IRL friend of Destiny and occasional streamer. Sysadmin by day. [twitch.tv/theabraxas] (http://twitch.tv/TheAbraxas)
 
 **Siglemic** - NA's best Super Mario 64 speed runner. [twitch.tv/siglemic] (http://twitch.tv/siglemic)
 
