@@ -34,7 +34,7 @@
 
 **Copticlol** - Former League of Legends Ranked 5s Teammate. 
 
-**Elevencyan** - Creator of Destiny Art.  [imgur.com/jk8nFDS] (http://i.imgur.com/jk8nFDS.jpg)
+**Elevencyan** - Creator of Destiny Art.  [imgur/jk8nFDS] (http://i.imgur.com/jk8nFDS.jpg)
 
 **EnjoiiPanda** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
