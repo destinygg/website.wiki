@@ -8,7 +8,7 @@
 
  **Double_ultras** - Destiny's Ex-GF. Mother of Destiny's child, Nathan. ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png)
 
- **Erisann** - Destiny's Girlfriend and safekeeper of ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) [twitch.tv/Erisann] (http://twitch.tv/Erisann) 
+ **Erisann** - Destiny's Ex-GF and safekeeper of ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) [twitch.tv/Erisann] (http://twitch.tv/Erisann) 
 
  **Fate** - Also known as Beebz. League of Legends streamer.  [twitch.tv/FateFalls] (http://twitch.tv/FateFalls)
 
@@ -23,8 +23,9 @@
  **RenegadeZero** - Kyle. Long time friend of Destiny. DoTA Fan.
 
  **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back in the day. VoDs on YouTube! [twitch.tv/spsdebo] (http://twitch.tv/spsdebo)
-***
 
+ **TigerLily** - Destiny's Girlfriend 
+***
 
 # Notable People ![Notable](https://raw.github.com/destinygg/website/master/scripts/icons/icons/notable.png)
 
