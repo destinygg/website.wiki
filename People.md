@@ -6,21 +6,29 @@
 
  **desRowfighting** - DESBRO. ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) [twitch.tv/desrowfighting] (http://twitch.tv/desrowfighting) 
 
+ **EGHuK** - Protoss player for Team Evil Geniuses. [twitch.tv/EGHuK] (http://twitch.tv/EGHuK)
+
  **Double_ultras** - Destiny's Ex-GF. Mother of Destiny's child, Nathan. ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png)
 
  **Erisann** - Destiny's Ex-GF and safekeeper of ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) [twitch.tv/Erisann] (http://twitch.tv/Erisann) 
+
+ **ErisannsMom** - Erisann's Mother ![Hhhehhehe](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Hhhehhehe.png)
 
  **Fate** - Also known as Beebz. League of Legends streamer.  [twitch.tv/FateFalls] (http://twitch.tv/FateFalls)
 
  **LiquidSheth** - Member of TeamLiquid and all around nice guy. Enjoys crowstorms. ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png)  [twitch.tv/LiquidSheth] (http://twitch.tv/LiquidSheth) 
 
- **mibonnell** - Destiny's Mum
+ **mibonnell** - Destiny's Mother
 
  **Morrow** - Terran pro from Team Property. Map Maker Extraordinaire. [twitch.tv/MorroW] (http://twitch.tv/MorroW)
 
- **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)  [twitch.tv/ROOTCatZ] (http://twitch.tv/ROOTCatZ) 
+ **Nathanias** - SC2 Player and Caster. Former ROOT Member. [twitch.tv/Nathanias] (http://twitch.tv/Nathanias)
 
  **RenegadeZero** - Kyle. Long time friend of Destiny. DoTA Fan.
+
+ **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)  [twitch.tv/ROOTCatZ] (http://twitch.tv/ROOTCatZ) 
+
+ **ROOTMinigun** - Chad 'Motherfucking' Jones. ROOT Member. [twitch.tv/coLMinigun] (http://twitch.tv/coLMinigun)
 
  **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back in the day. VoDs on YouTube! [twitch.tv/spsdebo] (http://twitch.tv/spsdebo)
 
@@ -43,11 +51,9 @@
 
 **Littlebill902** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
-**Multiboxing** - Makes gaming software and websites. Original CEO of Wowhead, owner of Pwnboxer and Dimmdrive.com. Early JTV Admin. 
-
 **MisterSparkle** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
-**Nathanias** - SC2 Player and Caster. Former ROOT Member. [twitch.tv/Nathanias] (http://twitch.tv/Nathanias)
+**Multiboxing** - Makes gaming software and websites. Original CEO of Wowhead, owner of Pwnboxer and Dimmdrive.com. Early JTV Admin. 
 
 **Neonkitza** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
