@@ -28,7 +28,7 @@
 
  **ROOTCatZ** - Zerg brother. Co-owner & co-founder of ROOT Gaming. ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png)  [twitch.tv/ROOTCatZ] (http://twitch.tv/ROOTCatZ) 
 
- **ROOTMinigun** - Chad 'Motherfucking' Jones. ROOT Member. [twitch.tv/coLMinigun] (http://twitch.tv/coLMinigun)
+ **ROOTMinigun** - Chad 'Motherfucking' Jones. ROOT Member. ![CallChad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallChad.png)[twitch.tv/coLMinigun] (http://twitch.tv/coLMinigun)
 
  **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back in the day. VoDs on YouTube! [twitch.tv/spsdebo] (http://twitch.tv/spsdebo)
 
