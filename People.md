@@ -54,7 +54,7 @@
 
 **iBleeedOranGe**  - Lurker & head moderator of [reddit.com/r/diablo] (http://reddit.com/r/diablo)
 
-**jamiew0w** - Sold Destiny his EVE Character. 'Yesong'.
+**jamiew0w** - Sold Destiny the EVE Character, 'Yesong'.
 
 **KavikTV** - Rob from production. GameOn.GG ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OverRustle.png)
 
