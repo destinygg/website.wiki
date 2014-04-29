@@ -16,6 +16,8 @@
 * ![DuckerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DuckerZ.png) DuckerZ (submitted by RightToBearArmsLOL)
 * ![DURRSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DURRSTINY.png) DURRSTINY (submitted by xxtphty)
 * ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png) FeedNathan (submitted by RightToBearArmsLOL)
+* ![FerretLOL](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FerretLOL.png) 
+FerretLOL (submitted by Camyo)
 * ![FIDGETLOL](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FIDGETLOL.png) FIDGETLOL (submitted by DidMyWorst)
 * ![FrankerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FrankerZ.png) FrankerZ (submitted by RightToBearArmsLOL)
 * ![GameOfThrows](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/GameOfThrows.png) GameOfThrows (submitted by RightToBearArmsLOL)
