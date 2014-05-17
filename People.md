@@ -42,7 +42,7 @@
 
 **Cammalese** - Best ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BasedGod.png) in chat 
 
-**Cheekzz** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
+**Cheekzz** - 5 years of chatting.  Leader of the red-headed community.  GM SOTIS teammate.
 
 **Copticlol** - Former League of Legends Ranked 5s Teammate. 
 
