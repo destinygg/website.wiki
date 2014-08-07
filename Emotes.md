@@ -9,7 +9,7 @@
 * ![DaFeels](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DaFeels.png) DaFeels (submitted by mitsaff16)
 * ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DappaKappa.png) DappaKappa (submitted by RightToBearArmsLOL)
 * ![DatGeoff](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DatGeoff.png) DatGeoff (submitted by RightToBearArmsLOL)
-* ![DAFUK](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) DAFUK  (submitted by Camyo)
+* ![DAFUK](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DAFUK.png) DAFUK  (submitted by Camyo)
 * ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) DESBRO (made by Lil_Jokerr submitted by Desrow himself)
 * ![Disgustiny](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Disgustiny.png) Disgustiny (submitted by Lil_Jokerr)
 * ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DJAslan.png) DJAslan (submitted by RightToBearArmsLOL)
