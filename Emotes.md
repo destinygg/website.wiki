@@ -2,6 +2,7 @@
 * ![Abathur](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Abathur.png) Abathur (submitted by RightToBearArmsLOL)
 * ![AngelThump](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/AngelThump.png) AngelThump (submitted by RightToBearArmsLOL)
 * ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) ASLAN  (submitted by Mitsaff)
+* ![AYYYLMAO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/AYYYLMAO.png) AYYYLMAO (submitted by anndee90 + xxtphty)
 * ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BasedGod.png) BasedGod (submitted by RightToBearArmsLOL)
 * ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BibleThump.png) BibleThump (submitted by RightToBearArmsLOL)
 * ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png) CallCatz (submitted by Mitsaff)
