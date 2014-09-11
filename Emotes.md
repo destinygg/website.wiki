@@ -1,7 +1,6 @@
 ## "Custom" emotes
 * ![Abathur](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Abathur.png) Abathur (submitted by RightToBearArmsLOL)
 * ![AngelThump](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/AngelThump.png) AngelThump (submitted by RightToBearArmsLOL)
-* ![ASLAN](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/ASLAN.png) ASLAN  (submitted by Mitsaff)
 * ![AYYYLMAO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/AYYYLMAO.png) AYYYLMAO (submitted by anndee90 + xxtphty)
 * ![BasedGod](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BasedGod.png) BasedGod (submitted by RightToBearArmsLOL)
 * ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BibleThump.png) BibleThump (submitted by RightToBearArmsLOL)
@@ -11,9 +10,7 @@
 * ![DappaKappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DappaKappa.png) DappaKappa (submitted by RightToBearArmsLOL)
 * ![DatGeoff](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DatGeoff.png) DatGeoff (submitted by RightToBearArmsLOL)
 * ![DAFUK](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DAFUK.png) DAFUK  (submitted by Camyo)
-* ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) DESBRO (made by Lil_Jokerr submitted by Desrow himself)
 * ![Disgustiny](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Disgustiny.png) Disgustiny (submitted by Lil_Jokerr)
-* ![DJAslan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DJAslan.png) DJAslan (submitted by RightToBearArmsLOL)
 * ![Dravewin](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Dravewin.png) Dravewin (submitted by DidMyWorst)
 * ![DuckerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DuckerZ.png) DuckerZ (submitted by RightToBearArmsLOL)
 * ![DURRSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DURRSTINY.png) DURRSTINY (submitted by xxtphty)
