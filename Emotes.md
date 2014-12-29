@@ -28,18 +28,23 @@ FerretLOL (submitted by Camyo)
 * ![KINGSLY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/KINGSLY.png) KINGSLY (submitted by Camyo)
 * ![Klappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Klappa.png) Klappa (submitted by RightToBearArmsLOL)
 * ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LUL.png) LUL (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
+* ![MASTERB8] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MASTERB8.png) MASTERB8 (submitted by Cracksi, originally by SAVAGE_SwiftRage, even more originally by the internet)
 * ![MLADY] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MLADY.png) MLADY (submitted by Cracksi)
 * ![MotherFuckinGame](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/MotherFuckinGame.png) MotherFuckinGame (submitted by RightToBearArmsLOL)
 * ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/NoTears.png) NoTears (submitted by SaikoGekido)
 * ![OhKrappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OhKrappa.png) OhKrappa (submitted by RightToBearArmsLOL)
 * ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OverRustle.png) OverRustle (submitted by SaikoGekido)
 * ![SoDoge](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SoDoge.png) SoDoge (submitted by RightToBearArmsLOL)
-* ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SoSad.png) SoSad (submitted by RightToBearArmsLOL)
+* ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SoSad.png) SoSad (submitted by RightToBearArmsLOL, made awesome by Cracksi)
+* ![SOTRIGGERED](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SOTRIGGERED.png) SOTRIGGERED (submitted by Cracksi)
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png) SURPRISE (submitted by xxtphty)
 * ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
 * ![UWOTM8](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/UWOTM8.png) UWOTM8(submitted by RightToBearArmsLOL)
 * ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 * ![WhoahDude](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WhoahDude.png) WhoahDude (submitted by Bronzer)
+
+## Christmas emotes
+### First by RightToBearArmsLol, all the rest by Cracksi
 
 ## Emotes from TwitchTV
 #RIP IN PEACE
