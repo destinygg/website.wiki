@@ -50,6 +50,7 @@ FerretLOL (submitted by Camyo)
 * ![UWOTM8](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/UWOTM8.png) UWOTM8(submitted by RightToBearArmsLOL)
 * ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 * ![WhoahDude](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WhoahDude.png) WhoahDude (submitted by Bronzer)
+* ![YEE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/YEE.png) YEE
 
 ## Christmas emotes
 ### First by RightToBearArmsLol, all the rest by Cracksi
