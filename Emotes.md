@@ -31,6 +31,7 @@ FerretLOL (submitted by Camyo)
 * ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LUL.png) LUL (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
 * ![MASTERB8] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MASTERB8.png) MASTERB8 (submitted by Cracksi, originally by SAVAGE_SwiftRage, even more originally by the internet)
 * ![MLADY] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MLADY.png) MLADY (submitted by Cracksi)
+* ![Memegasm] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/Memegasm.png) Memegasm
 * ![MotherFuckinGame](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/MotherFuckinGame.png) MotherFuckinGame (submitted by RightToBearArmsLOL)
 * ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/NoTears.png) NoTears (submitted by SaikoGekido)
 * ![OhKrappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OhKrappa.png) OhKrappa (submitted by RightToBearArmsLOL)
