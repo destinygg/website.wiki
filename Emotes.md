@@ -28,29 +28,29 @@ FerretLOL (submitted by Camyo)
 * ![INFESTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/INFESTINY.png) INFESTINY (submitted by DidMyWorst)
 * ![Kappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Kappa.png) Kappa (submitted by RightToBearArmsLOL)
 * ![Klappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Klappa.png) Klappa (submitted by RightToBearArmsLOL)
+* ![LeRuse](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LeRuse.png) LeRuse
 * ![LIES](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LIES.png) LIES (by Cracksi)
 * ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LUL.png) LUL (Copyright by silverfire @ [TeamLiquid](http://www.teamliquid.net/forum/viewmessage.php?topic_id=419712))
-* ![LeRuse](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LeRuse.png) LeRuse
 * ![MASTERB8] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MASTERB8.png) MASTERB8 (submitted by Cracksi, originally by SAVAGE_SwiftRage, even more originally by the internet)
-* ![MLADY] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MLADY.png) MLADY (submitted by Cracksi)
 * ![Memegasm] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/Memegasm.png) Memegasm
+* ![MLADY] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MLADY.png) MLADY (submitted by Cracksi)
 * ![MotherFuckinGame](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/MotherFuckinGame.png) MotherFuckinGame (submitted by RightToBearArmsLOL)
-* ![NOTMYTEMPO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/NOTMYTEMPO.png) NOTMYTEMPO
 * ![Nappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Nappa.png) Nappa
 * ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/NoTears.png) NoTears (submitted by SaikoGekido)
+* ![NOTMYTEMPO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/NOTMYTEMPO.png) NOTMYTEMPO
 * ![OhKrappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OhKrappa.png) OhKrappa (submitted by RightToBearArmsLOL)
 * ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OverRustle.png) OverRustle (submitted by SaikoGekido)
 * ![PEPE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/PEPE.png) PEPE
+* ![SLEEPSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SLEEPSTINY.png) SLEEPSTINY
 * ![SoDoge](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SoDoge.png) SoDoge (submitted by RightToBearArmsLOL)
 * ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SoSad.png) SoSad (submitted by RightToBearArmsLOL, made awesome by Cracksi)
-* ![SLEEPSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SLEEPSTINY.png) SLEEPSTINY
 * ![SOTRIGGERED](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SOTRIGGERED.png) SOTRIGGERED (submitted by Cracksi)
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png) SURPRISE (submitted by xxtphty)
 * ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
 * ![UWOTM8](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/UWOTM8.png) UWOTM8(submitted by RightToBearArmsLOL)
 * ![WEEWOO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WEEWOO.png) WEEWOO
-* ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 * ![WhoahDude](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WhoahDude.png) WhoahDude (submitted by Bronzer)
+* ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 * ![YEE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/YEE.png) YEE
 
 ## Christmas emotes
