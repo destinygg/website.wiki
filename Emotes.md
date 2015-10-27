@@ -35,6 +35,7 @@ FerretLOL (submitted by Camyo)
 * ![MLADY] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/MLADY.png) MLADY (submitted by Cracksi)
 * ![Memegasm] (https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/Memegasm.png) Memegasm
 * ![MotherFuckinGame](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/MotherFuckinGame.png) MotherFuckinGame (submitted by RightToBearArmsLOL)
+* ![NOTMYTEMPO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/NOTMYTEMPO.png) NOTMYTEMPO
 * ![NoTears](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/NoTears.png) NoTears (submitted by SaikoGekido)
 * ![OhKrappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OhKrappa.png) OhKrappa (submitted by RightToBearArmsLOL)
 * ![OverRustle](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/OverRustle.png) OverRustle (submitted by SaikoGekido)
