@@ -6,6 +6,7 @@
 * ![BibleThump](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/BibleThump.png) BibleThump (submitted by RightToBearArmsLOL)
 * ![CallCatz](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallCatz.png) CallCatz (submitted by Mitsaff)
 * ![CallChad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallChad.png) CallChad (submitted by D34th101)
+* ![CheekerZ](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CheekerZ.png) CheekerZ
 * ![DaFeels](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DaFeels.png) DaFeels (submitted by mitsaff16)
 * ![DAFUK](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DAFUK.png) DAFUK  (submitted by Camyo)
 * ![DANKMEMES](https://raw.githubusercontent.com/destinygg/website/master/scripts/emotes/emoticons/DANKMEMES.png) DANKMEMES  (submitted by Cracksi)
