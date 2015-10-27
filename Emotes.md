@@ -48,6 +48,7 @@ FerretLOL (submitted by Camyo)
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png) SURPRISE (submitted by xxtphty)
 * ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
 * ![UWOTM8](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/UWOTM8.png) UWOTM8(submitted by RightToBearArmsLOL)
+* ![WEEWOO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WEEWOO.png) WEEWOO
 * ![WORTH](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WORTH.png) WORTH (submitted by RightToBearArmsLOL)
 * ![WhoahDude](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/WhoahDude.png) WhoahDude (submitted by Bronzer)
 * ![YEE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/YEE.png) YEE
