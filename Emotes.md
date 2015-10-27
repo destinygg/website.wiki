@@ -39,6 +39,7 @@ FerretLOL (submitted by Camyo)
 * ![PEPE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/PEPE.png) PEPE
 * ![SoDoge](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SoDoge.png) SoDoge (submitted by RightToBearArmsLOL)
 * ![SoSad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SoSad.png) SoSad (submitted by RightToBearArmsLOL, made awesome by Cracksi)
+* ![SLEEPSTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SLEEPSTINY.png) SLEEPSTINY
 * ![SOTRIGGERED](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SOTRIGGERED.png) SOTRIGGERED (submitted by Cracksi)
 * ![SURPRISE](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/SURPRISE.png) SURPRISE (submitted by xxtphty)
 * ![TooSpicy](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/TooSpicy.png) TooSpicy (submitted by RightToBearArmsLOL on behalf of SourNotHardcore)
