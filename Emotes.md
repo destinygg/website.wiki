@@ -27,6 +27,7 @@ FerretLOL (submitted by Camyo)
 * ![Hhhehhehe](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Hhhehhehe.png) Hhhehhehe (submitted by DidMyWorst)
 * ![INFESTINY](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/INFESTINY.png) INFESTINY (submitted by DidMyWorst)
 * ![Kappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Kappa.png) Kappa (submitted by RightToBearArmsLOL)
+* ![KappaRoss](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/KappaRoss.png) KappaRoss
 * ![Klappa](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/Klappa.png) Klappa (submitted by RightToBearArmsLOL)
 * ![LeRuse](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LeRuse.png) LeRuse
 * ![LIES](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LIES.png) LIES (by Cracksi)
