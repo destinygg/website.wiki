@@ -4,8 +4,6 @@
 
  **ChanmanV** - Co-Host of Unfiltered, plays Hearthstone likes its his job.  [twitch.tv/ChanmanV] (http://twitch.tv/ChanmanV)
 
- **desRowfighting** - DESBRO. ![DESBRO](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/DESBRO.png) [twitch.tv/desrowfighting] (http://twitch.tv/desrowfighting) 
-
  **Double_ultras** - Destiny's Ex-GF. Mother of Destiny's child, Nathan. ![FeedNathan](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/FeedNathan.png)
 
  **EGHuK** - Protoss player for Team Evil Geniuses. [twitch.tv/EGHuK] (http://twitch.tv/EGHuK)
@@ -31,8 +29,6 @@
  **ROOTMinigun** - Chad 'Motherfucking' Jones. ROOT Member. ![CallChad](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/CallChad.png)[twitch.tv/coLMinigun] (http://twitch.tv/coLMinigun)
 
  **Spsdebo** - Formerly High Masters Terran that Destiny had on stream back in the day. VoDs on YouTube! [twitch.tv/spsdebo] (http://twitch.tv/spsdebo)
-
- **TigerLily** - Destiny's Girlfriend 
 
   **TotalBiscuit** - Youtuber. Commentator. CynicalBrit. ![LUL](https://raw.github.com/destinygg/website/master/scripts/emotes/emoticons/LUL.png) [twitch.tv/TotalBiscuit] (http://twitch.tv/TotalBiscuit)
 
@@ -77,25 +73,7 @@
 **Speed112** - Long time fan / chatter (want a personalized message / description? Follow instructions below)
 
 **TheAbraxas** - IRL friend of Destiny, casual streamer, pianist. Sysadmin by day. [twitch.tv/theabraxas] (http://twitch.tv/TheAbraxas)
-***
 
-# Notable EVE Players ![EVE Notable] (https://raw.github.com/destinygg/website/master/scripts/icons/icons/evenotable.png)
-
-**CCP_Dolan** - EVE Community Rep at CCP Games. [twitter.com/CCPDolan] (https://twitter.com/CCPDolan)
-
-**CCP_Fozzie** - Game Designed at CCP Games. [twitter.com/CCP_Fozzie] (https://twitter.com/CCP_Fozzie)
-
-**CCP_Logibro** - EVE Community Team Member at CCP Games. [twitter.com/CCP_Logibro] (https://twitter.com/CCP_Logibro)
-
-**CCP_Manifest** - Member of the CCP PR and Social Media team. [twitter.com/CCP_Manifest] (https://twitter.com/CCP_Manifest)
-
-**elite_** - Nanashi No Geemu Director. Will kick you from Corp without hesitation. In-Game Name = Tortheldron.
-
-**Laztel** - FC from Amok.. One of the main FCs in the big Titan Battle [Wikipedia link] (http://en.wikipedia.org/wiki/Bloodbath_of_B-R5RB). In-Game Name = Lazarus Telraven 
-
-**Lumpymayo** - BNI Member. Bombs until nerdtears are shed.
-
-**Sting122** - Nanashi No Geemu Director. 'Le'terally the Hitler Mumble deserves. In-Game Name = sting122.
 ***
 
 # Composition Challenge Winners ![Composition Challenge Winner] (https://raw.github.com/destinygg/website/master/scripts/icons/icons/compchallenge.png)
