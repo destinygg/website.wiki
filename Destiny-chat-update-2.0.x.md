@@ -1,5 +1,3 @@
-# Destiny chat update 2.0.x
-
 Some love for the chat ...
 
 # Changes
